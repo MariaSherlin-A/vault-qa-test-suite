@@ -1,0 +1,29 @@
+{
+  "scannedAt": "2026-12-09T17:17:31.840Z",
+  "axeVersion": "4.14.1",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "best-practice"
+  ],
+  "runs": [
+    {
+      "form": "desktop",
+      "page": "pages-index",
+      "url": "file:///C:/Users/Sherlla/vault-qa-test-suite/index.html",
+      "file": "axe-desktop-pages-index.json",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "form": "mobile",
+      "page": "pages-index",
+      "url": "file:///C:/Users/Sherlla/vault-qa-test-suite/index.html",
+      "file": "axe-mobile-pages-index.json",
+      "violations": [],
+      "incomplete": []
+    }
+  ]
+}
