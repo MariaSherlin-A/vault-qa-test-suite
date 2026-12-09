@@ -1,0 +1,32 @@
+[
+  {
+    "id": "API-01",
+    "actual": "HTTP 200; median 70 ms over 5 runs (847, 89, 41, 70, 40 ms); all assertions passed",
+    "status": "Pass",
+    "environment": "Node v20.20.0 fetch, Windows 11",
+    "executed_by": "Automated (automation/api-checks.mjs)",
+    "date": "2026-12-09",
+    "defect_id": "",
+    "source": "reports/api/api-results.json"
+  },
+  {
+    "id": "API-02",
+    "actual": "HTTP 200; median 568 ms over 5 runs (568, 663, 265, 238, 788 ms); all assertions passed",
+    "status": "Pass",
+    "environment": "Node v20.20.0 fetch, Windows 11",
+    "executed_by": "Automated (automation/api-checks.mjs)",
+    "date": "2026-12-09",
+    "defect_id": "",
+    "source": "reports/api/api-results.json"
+  },
+  {
+    "id": "API-03",
+    "actual": "HTTP 200; median 46 ms over 5 runs (46, 102, 102, 31, 40 ms); all assertions passed",
+    "status": "Pass",
+    "environment": "Node v20.20.0 fetch, Windows 11",
+    "executed_by": "Automated (automation/api-checks.mjs)",
+    "date": "2026-12-09",
+    "defect_id": "",
+    "source": "reports/api/api-results.json"
+  }
+]
