@@ -1,0 +1,64 @@
+[
+  {
+    "form": "desktop",
+    "fetchTime": "2026-12-09T17:07:05.527Z",
+    "lighthouseVersion": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+    "scores": {
+      "performance": 78,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "metrics": {
+      "FCP": "1.3 s",
+      "LCP": "1.7 s",
+      "TBT": "110 ms",
+      "CLS": "0.127",
+      "SpeedIndex": "2.7 s"
+    },
+    "failedAccessibilityAudits": [
+      {
+        "id": "color-contrast",
+        "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+        "items": 7
+      },
+      {
+        "id": "skip-link",
+        "title": "Skip links are not focusable.",
+        "items": 1
+      }
+    ]
+  },
+  {
+    "form": "mobile",
+    "fetchTime": "2026-12-09T17:08:19.813Z",
+    "lighthouseVersion": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+    "scores": {
+      "performance": 31,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 91
+    },
+    "metrics": {
+      "FCP": "6.2 s",
+      "LCP": "7.7 s",
+      "TBT": "580 ms",
+      "CLS": "0.223",
+      "SpeedIndex": "11.6 s"
+    },
+    "failedAccessibilityAudits": [
+      {
+        "id": "color-contrast",
+        "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+        "items": 7
+      },
+      {
+        "id": "skip-link",
+        "title": "Skip links are not focusable.",
+        "items": 1
+      }
+    ]
+  }
+]

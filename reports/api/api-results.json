@@ -1,0 +1,123 @@
+{
+  "ranAt": "2026-12-09T17:04:30.630Z",
+  "runsPerCheck": 5,
+  "node": "v20.20.0",
+  "results": [
+    {
+      "id": "API-01",
+      "title": "Home page returns 200 HTML with security headers",
+      "request": {
+        "method": "GET",
+        "url": "https://steal-this-vault.vercel.app/"
+      },
+      "httpStatus": 200,
+      "timesMs": [
+        847,
+        89,
+        41,
+        70,
+        40
+      ],
+      "medianMs": 70,
+      "asserts": [
+        {
+          "name": "status is 200",
+          "ok": true
+        },
+        {
+          "name": "content-type is text/html",
+          "ok": true
+        },
+        {
+          "name": "page title is present",
+          "ok": true
+        },
+        {
+          "name": "X-Content-Type-Options: nosniff",
+          "ok": true
+        },
+        {
+          "name": "Referrer-Policy set",
+          "ok": true
+        },
+        {
+          "name": "median response time ≤ 2000 ms (got 70 ms)",
+          "ok": true
+        }
+      ],
+      "status": "Pass"
+    },
+    {
+      "id": "API-02",
+      "title": "Chain proxy /lcd returns the latest block as JSON",
+      "request": {
+        "method": "GET",
+        "url": "https://steal-this-vault.vercel.app/lcd/cosmos/base/tendermint/v1beta1/blocks/latest"
+      },
+      "httpStatus": 200,
+      "timesMs": [
+        568,
+        663,
+        265,
+        238,
+        788
+      ],
+      "medianMs": 568,
+      "asserts": [
+        {
+          "name": "status is 200",
+          "ok": true
+        },
+        {
+          "name": "content-type is application/json",
+          "ok": true
+        },
+        {
+          "name": "block height is a positive number",
+          "ok": true
+        },
+        {
+          "name": "chain id is qorechain-diana",
+          "ok": true
+        },
+        {
+          "name": "median response time ≤ 3000 ms (got 568 ms)",
+          "ok": true
+        }
+      ],
+      "status": "Pass"
+    },
+    {
+      "id": "API-03",
+      "title": "Unknown path falls back to the app (SPA rewrite), not a 404 page",
+      "request": {
+        "method": "GET",
+        "url": "https://steal-this-vault.vercel.app/this-page-does-not-exist"
+      },
+      "httpStatus": 200,
+      "timesMs": [
+        46,
+        102,
+        102,
+        31,
+        40
+      ],
+      "medianMs": 46,
+      "asserts": [
+        {
+          "name": "status is 200",
+          "ok": true
+        },
+        {
+          "name": "serves the app shell",
+          "ok": true
+        },
+        {
+          "name": "median response time ≤ 2000 ms (got 46 ms)",
+          "ok": true
+        }
+      ],
+      "status": "Pass"
+    }
+  ]
+}

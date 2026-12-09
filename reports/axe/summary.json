@@ -1,0 +1,539 @@
+{
+  "scannedAt": "2026-12-09T17:04:33.339Z",
+  "axeVersion": "4.14.1",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "best-practice"
+  ],
+  "runs": [
+    {
+      "form": "desktop",
+      "page": "home",
+      "url": "https://steal-this-vault.vercel.app/",
+      "file": "axe-desktop-home.json",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 8,
+          "targets": [
+            ".lstep:nth-child(1) > .lstep-n.micro",
+            ".lstep:nth-child(1) > h3",
+            ".lstep:nth-child(1) > p",
+            ".lstep:nth-child(3) > .lstep-n.micro",
+            ".lstep:nth-child(3) > h3"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        },
+        {
+          "id": "skip-link",
+          "impact": "moderate",
+          "help": "The skip-link target should exist and be focusable",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 10
+        }
+      ]
+    },
+    {
+      "form": "desktop",
+      "page": "lab",
+      "url": "https://steal-this-vault.vercel.app/#lab",
+      "file": "axe-desktop-lab.json",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".nextview > .micro"
+          ]
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            "html"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 5
+        }
+      ]
+    },
+    {
+      "form": "desktop",
+      "page": "intruders",
+      "url": "https://steal-this-vault.vercel.app/#intruders",
+      "file": "axe-desktop-intruders.json",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 4,
+          "targets": [
+            "li:nth-child(1) > .intruder-tag--stranger.intruder-tag",
+            ".intruder-head > .intruder-tag--stranger.intruder-tag",
+            ".is-took > p",
+            ".nextview > .micro"
+          ]
+        },
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "help": "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+          "tags": [
+            "wcag2a",
+            "wcag131"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".intruder--robbed > .intruder-tally"
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "help": "Heading levels should only increase by one",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".intruder--robbed > h4"
+          ]
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            "html"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        },
+        {
+          "id": "skip-link",
+          "impact": "moderate",
+          "help": "The skip-link target should exist and be focusable",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 5
+        }
+      ]
+    },
+    {
+      "form": "desktop",
+      "page": "technical",
+      "url": "https://steal-this-vault.vercel.app/#technical",
+      "file": "axe-desktop-technical.json",
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            "html"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        },
+        {
+          "id": "skip-link",
+          "impact": "moderate",
+          "help": "The skip-link target should exist and be focusable",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 5
+        }
+      ]
+    },
+    {
+      "form": "mobile",
+      "page": "home",
+      "url": "https://steal-this-vault.vercel.app/",
+      "file": "axe-mobile-home.json",
+      "violations": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "tags": [
+            "wcag2a",
+            "wcag412"
+          ],
+          "nodes": 2,
+          "targets": [
+            "div:nth-child(1) > dd > .skel[aria-label=\"Loading\"]",
+            "div:nth-child(2) > dd > .skel[aria-label=\"Loading\"]"
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 8,
+          "targets": [
+            ".lstep:nth-child(1) > .lstep-n.micro",
+            ".lstep:nth-child(1) > h3",
+            ".lstep:nth-child(1) > p",
+            ".lstep:nth-child(3) > .lstep-n.micro",
+            ".lstep:nth-child(3) > h3"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        },
+        {
+          "id": "skip-link",
+          "impact": "moderate",
+          "help": "The skip-link target should exist and be focusable",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 4
+        }
+      ]
+    },
+    {
+      "form": "mobile",
+      "page": "lab",
+      "url": "https://steal-this-vault.vercel.app/#lab",
+      "file": "axe-mobile-lab.json",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".nextview > .micro"
+          ]
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            "html"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "form": "mobile",
+      "page": "intruders",
+      "url": "https://steal-this-vault.vercel.app/#intruders",
+      "file": "axe-mobile-intruders.json",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 4,
+          "targets": [
+            "li:nth-child(1) > .intruder-tag--stranger.intruder-tag",
+            ".intruder-head > .intruder-tag--stranger.intruder-tag",
+            ".is-took > p",
+            ".nextview > .micro"
+          ]
+        },
+        {
+          "id": "definition-list",
+          "impact": "serious",
+          "help": "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+          "tags": [
+            "wcag2a",
+            "wcag131"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".intruder--robbed > .intruder-tally"
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "help": "Heading levels should only increase by one",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".intruder--robbed > h4"
+          ]
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            "html"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        },
+        {
+          "id": "skip-link",
+          "impact": "moderate",
+          "help": "The skip-link target should exist and be focusable",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "form": "mobile",
+      "page": "technical",
+      "url": "https://steal-this-vault.vercel.app/#technical",
+      "file": "axe-mobile-technical.json",
+      "violations": [
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            "html"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "help": "Scrollable region must have keyboard access",
+          "tags": [
+            "wcag2a",
+            "wcag211",
+            "wcag213"
+          ],
+          "nodes": 1,
+          "targets": [
+            "pre"
+          ]
+        },
+        {
+          "id": "skip-link",
+          "impact": "moderate",
+          "help": "The skip-link target should exist and be focusable",
+          "tags": [
+            "best-practice"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".skip"
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2
+        }
+      ]
+    }
+  ]
+}
