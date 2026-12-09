@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steal This Vault: Manual &amp; Accessibility Test Suite</title>
+<meta name="description" content="Test plan, 50 manual test cases, defect log and WCAG 2.1 AA accessibility audit for a live web app.">
+<style>
+:root { --ink:#1b1f29; --muted:#4a5263; --navy:#1f2a44; --line:#d5dae3; --bg:#f7f8fb; --card:#ffffff;
+  --pass:#0a7d1c; --fail:#b3261e; --blocked:#8a5a00; }
+* { box-sizing:border-box; }
+body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+a { color:#1d4ed8; }
+a:focus-visible, summary:focus-visible, .tablewrap:focus-visible { outline:3px solid #1d4ed8; outline-offset:2px; }
+.skip { position:absolute; left:-999px; top:8px; background:var(--navy); color:#fff; padding:8px 12px; }
+.skip:focus { left:8px; }
+header { background:var(--navy); color:#fff; padding:40px 20px 32px; }
+header a { color:#cfe0ff; }
+.wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+h1 { font-size:clamp(1.7rem,4vw,2.5rem); margin:0 0 8px; line-height:1.15; }
+h2 { font-size:1.35rem; margin:40px 0 12px; color:var(--navy); }
+.lead { max-width:60ch; color:#e3e8f2; margin:0; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-top:-20px; }
+.kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+.kpi strong { display:block; font-size:1.9rem; line-height:1.1; color:var(--navy); }
+.kpi span { color:var(--muted); font-size:.92rem; }
+.note { background:#fff7e0; border:1px solid #e8c766; border-radius:8px; padding:12px 14px; margin:24px 0 0; }
+.tablewrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:10px; }
+table { border-collapse:collapse; width:100%; font-size:.94rem; }
+caption { text-align:left; padding:12px 14px 4px; font-weight:600; color:var(--muted); }
+th, td { padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+thead th { background:#eef1f7; color:var(--navy); font-weight:600; white-space:nowrap; }
+tbody tr:last-child > * { border-bottom:0; }
+td:not(:nth-child(2)) { white-space:nowrap; }
+.barcell { width:34%; min-width:160px; }
+.bar { display:flex; gap:2px; height:22px; border-radius:4px; overflow:hidden; }
+.seg { display:flex; align-items:center; justify-content:center; font-size:.78rem; font-weight:700; }
+.seg--pass { background:#0a7d1c; color:#fff; } .seg--fail { background:#b3261e; color:#fff; }
+.seg--blocked { background:#fbb315; color:#0b0b0b; } .seg--notrun { background:#e3e6ec; color:#1b1f29; }
+.legend { display:flex; flex-wrap:wrap; gap:16px; margin:10px 2px 0; color:var(--muted); font-size:.9rem; list-style:none; padding:0; }
+.legend li::before { content:""; display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-1px; background:var(--c); }
+.sev { display:inline-block; padding:1px 8px; border-radius:999px; font-size:.82rem; font-weight:600; border:1px solid currentColor; }
+.sev--critical, .sev--high { color:var(--fail); } .sev--medium { color:var(--blocked); } .sev--low { color:#1f4e78; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+.card h3 { margin:0 0 6px; font-size:1.05rem; }
+.card ul { margin:6px 0 0; padding-left:20px; }
+footer { margin:48px 0 0; padding:24px 0 40px; border-top:1px solid var(--line); color:var(--muted); font-size:.92rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <h1>Manual &amp; Accessibility Test Suite</h1>
+    <p class="lead">Test plan, 50 manual test cases, defect log and a WCAG 2.1 AA audit of <a href="https://steal-this-vault.vercel.app">Steal This Vault</a>, a live web app, tested in Chrome, Edge and Firefox on Windows 11, on a real Android phone, and with the NVDA screen reader.</p>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section aria-label="Key figures" class="kpis" style="margin-top:24px">
+    <div class="kpi"><strong>0/50</strong><span>manual cases executed</span></div>
+    <div class="kpi"><strong>–</strong><span>pass rate of executed cases</span></div>
+    <div class="kpi"><strong>10</strong><span>defects logged (0 closed)</span></div>
+    <div class="kpi"><strong>95</strong><span>Lighthouse accessibility score</span></div>
+  </section>
+  <p class="note" role="note"><strong>Execution in progress:</strong> 0 of 50 manual cases have been run. Cases not yet run are shown as “Not Run”, not as passed.</p>
+
+  <h2 id="exec">Execution by test type</h2>
+  <div class="tablewrap" role="region" aria-labelledby="exec" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Type</th><th scope="col">Planned</th><th scope="col">Executed</th><th scope="col">Pass</th><th scope="col">Fail</th><th scope="col">Blocked</th><th scope="col">Not run</th><th scope="col">Pass %</th><th scope="col">Status</th></tr></thead>
+    <tbody>
+<tr><th scope="row">Functional</th><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td><td>18</td><td>–</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--notrun" style="flex:18">18</span></div></td></tr>
+<tr><th scope="row">UI</th><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8</td><td>–</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--notrun" style="flex:8">8</span></div></td></tr>
+<tr><th scope="row">Cross-browser</th><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td><td>–</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--notrun" style="flex:6">6</span></div></td></tr>
+<tr><th scope="row">Mobile (Android)</th><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8</td><td>–</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--notrun" style="flex:8">8</span></div></td></tr>
+<tr><th scope="row">Accessibility</th><td>10</td><td>0</td><td>0</td><td>0</td><td>0</td><td>10</td><td>–</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--notrun" style="flex:10">10</span></div></td></tr>
+<tr><th scope="row">API</th><td>3</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>100%</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--pass" style="flex:3">3</span></div></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="legend" aria-label="Bar colours">
+    <li style="--c:#0a7d1c">Pass</li><li style="--c:#b3261e">Fail</li><li style="--c:#fbb315">Blocked</li><li style="--c:#e3e6ec">Not run</li>
+  </ul>
+  <p>API checks are automated and listed separately from the 50 manual cases.</p>
+
+  <h2 id="defects">Defect log</h2>
+  <div class="tablewrap" role="region" aria-labelledby="defects" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">ID</th><th scope="col">Title</th><th scope="col">Severity</th><th scope="col">Priority</th><th scope="col">WCAG</th><th scope="col">Found by</th><th scope="col">Status</th></tr></thead>
+    <tbody>
+<tr><th scope="row">DEF-001</th><td>Red tag and alert text fail colour contrast (4.02:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-002</th><td>&#x27;[NN] // NEXT&#x27; label on the violet next-page link fails contrast (3.7:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P3</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 and Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-003</th><td>Two-locks step text stays dimmed to 18% opacity after the animation (1.28:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 and Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-004</th><td>&#x27;Skip to the attack lab&#x27; link has no target on the home, Intruders and Technical views</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>2.4.1 Bypass Blocks, A (best-practice rule)</td><td>axe-core 4.14.1 and Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-005</th><td>Lab, Intruders and Technical views have no level-1 heading; Intruders skips from h2 to h4</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>1.3.1 Info and Relationships, 2.4.6 Headings and Labels (best-practice rules)</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-006</th><td>Intruder tally uses an invalid &lt;dl&gt; structure</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>1.3.1 Info and Relationships, A</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-007</th><td>Loading skeleton puts aria-label on a plain &lt;span&gt;</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>4.1.2 Name, Role, Value, A</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-008</th><td>Scrollable code block on Technical cannot be scrolled by keyboard on small screens</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>2.1.1 Keyboard, A</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-009</th><td>/robots.txt returns the HTML app shell instead of a robots file</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>n/a</td><td>Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-010</th><td>Slow first load and layout shift on mobile (Lighthouse mobile performance 31)</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>n/a</td><td>Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="auto">Automated evidence</h2>
+  <p>Lighthouse and axe-core support the manual audit; they are not counted as manual execution.</p>
+  <div class="tablewrap" role="region" aria-labelledby="auto" tabindex="0">
+  <table>
+    <caption>Lighthouse 12.8.2, run 2026-12-09</caption>
+    <thead><tr><th scope="col">Form factor</th><th scope="col">Performance</th><th scope="col">Accessibility</th><th scope="col">Best practices</th><th scope="col">SEO</th><th scope="col">LCP</th><th scope="col">CLS</th></tr></thead>
+    <tbody>
+<tr><th scope="row">Desktop</th><td>78</td><td>95</td><td>100</td><td>91</td><td>1.7 s</td><td>0.127</td></tr>
+<tr><th scope="row">Mobile</th><td>31</td><td>95</td><td>100</td><td>91</td><td>7.7 s</td><td>0.223</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="method">Method</h2>
+  <div class="grid2">
+    <div class="card"><h3>STLC</h3><p>Requirement analysis → test plan → case design → environment setup → execution → defect reporting → closure report.</p></div>
+    <div class="card"><h3>Environments</h3><ul><li>Chrome, Edge, Firefox on Windows 11</li><li>Chrome on a real Android phone</li><li>NVDA screen reader with Chrome</li></ul></div>
+    <div class="card"><h3>Tools</h3><ul><li>Excel tracker (openpyxl)</li><li>Lighthouse, axe-core, Chrome DevTools</li><li>Node fetch API checks (status, headers, timing)</li></ul></div>
+  </div>
+
+  <h2 id="docs">Documents</h2>
+  <ul>
+    <li><a href="https://github.com/MariaSherlin-A/vault-qa-test-suite/blob/main/docs/Test_Plan.md">Test plan (IEEE 829-lite)</a></li>
+    <li><a href="https://github.com/MariaSherlin-A/vault-qa-test-suite/raw/main/Test_Suite.xlsx">Test_Suite.xlsx: test cases, results and defect log</a></li>
+    <li><a href="https://github.com/MariaSherlin-A/vault-qa-test-suite/blob/main/docs/Accessibility_Audit.md">Accessibility audit (WCAG 2.1 AA)</a></li>
+    <li><a href="https://github.com/MariaSherlin-A/vault-qa-test-suite/blob/main/docs/Test_Summary_Report.md">Test summary report</a></li>
+    <li><a href="https://github.com/MariaSherlin-A/vault-qa-test-suite">Source repository</a></li>
+  </ul>
+</main>
+<footer class="wrap">Tested and written by Maria Sherlin A. Generated from the repository data on 2026-12-09.</footer>
+</body>
+</html>
