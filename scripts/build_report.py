@@ -91,7 +91,7 @@ for side in ("top", "right", "left"):
     ax.spines[side].set_visible(False)
 ax.spines["bottom"].set_color("#c2c2c2")
 ax.tick_params(axis="y", length=0)
-ax.set_title(f"Execution status by test type  ·  {manual['executed']} of {manual['planned']} manual cases executed", loc="left", fontsize=11, fontweight="bold", color="#1f2a44")
+ax.set_title(f"Execution status by test type  ·  {manual['Pass'] + manual['Fail']} of {manual['planned']} manual cases with a Pass/Fail verdict ({manual['Blocked']} blocked)", loc="left", fontsize=11, fontweight="bold", color="#1f2a44")
 ax.legend(ncol=4, loc="lower left", bbox_to_anchor=(0, -0.32), frameon=False)
 fig.tight_layout()
 fig.savefig(ROOT / "docs/img/execution_status.png", facecolor="#ffffff")
@@ -107,7 +107,11 @@ w("## 1. Summary\n")
 if manual["executed"] < manual["planned"]:
     w(f"> **Execution is incomplete: {manual['executed']} of {manual['planned']} manual cases have been run.** "
       f"The other {manual['planned'] - manual['executed']} are *Not Run* and are not counted as passed or failed.\n")
-w(f"- Manual cases: **{manual['planned']} planned, {manual['executed']} executed** — {manual['Pass']} passed, {manual['Fail']} failed, {manual['Blocked']} blocked, {manual['Not Run']} not run. Pass rate of executed cases: **{pct(manual['pct'])}**.")
+if manual["Blocked"]:
+    w(f"> **{manual['Pass'] + manual['Fail']} of {manual['planned']} manual cases have a Pass/Fail verdict.** "
+      f"{manual['Blocked']} were attempted but are *Blocked*: the expected result could not be verified, so they are neither passed nor failed and need a rerun "
+      f"({', '.join(sorted(k for k, v in LOG.items() if v['status'] == 'Blocked'))}).\n")
+w(f"- Manual cases: **{manual['planned']} planned, {manual['executed']} attempted, {manual['Pass'] + manual['Fail']} with a Pass/Fail verdict** — {manual['Pass']} passed, {manual['Fail']} failed, {manual['Blocked']} blocked, {manual['Not Run']} not run. Pass rate of attempted cases: **{pct(manual['pct'])}** ({manual['Pass']}/{manual['executed']}).")
 api = next(r for r in rows if r["type"] == "API")
 w(f"- API checks (automated, Postman-style): {api['planned']} planned, {api['executed']} executed, {api['Pass']} passed.")
 w(f"- Defects logged: **{len(DEFECTS)}** ({len(auto_found)} from automated scans, {len(manual_found)} from manual execution), {closed} closed.")
@@ -174,7 +178,7 @@ for r_ in risk:
 w("")
 w("## 7. Exit criteria\n")
 w("| Criterion | Met? |\n|---|---|")
-w(f"| All 50 manual cases run, or each one not run is listed with a reason | {'Yes' if manual['Not Run'] == 0 else 'No: ' + str(manual['Not Run']) + ' not run'} |")
+w(f"| All 50 manual cases run, or each one not run is listed with a reason | {'No: ' + str(manual['Not Run']) + ' not run' if manual['Not Run'] else ('Partly: all attempted, ' + str(manual['Blocked']) + ' Blocked (not verified, listed above)' if manual['Blocked'] else 'Yes')} |")
 w(f"| Every failure has a defect with severity, steps, expected vs actual and evidence | {'Yes' if all(LOG[c['id']].get('defect_id') for c in CASES if status(c) == 'Fail') else 'No'} |")
 w(f"| No open Critical defects | {'Yes' if not any(d['severity'] == 'Critical' and d['status'] not in ('Closed', 'Rejected') for d in DEFECTS) else 'No'} |")
 (ROOT / "docs/Test_Summary_Report.md").write_text("\n".join(md) + "\n", encoding="utf-8")
@@ -220,6 +224,8 @@ lhr = "\n".join(
 incomplete = (
     f'<p class="note" role="note"><strong>Execution in progress:</strong> {manual["executed"]} of {manual["planned"]} manual cases have been run. Cases not yet run are shown as “Not Run”, not as passed.</p>'
     if manual["executed"] < manual["planned"]
+    else f'<p class="note" role="note"><strong>{manual["Blocked"]} case(s) blocked:</strong> attempted, but the expected result could not be verified, so they count as neither passed nor failed and need a rerun.</p>'
+    if manual["Blocked"]
     else ""
 )
 page = f"""<!doctype html>
@@ -282,7 +288,7 @@ footer {{ margin:48px 0 0; padding:24px 0 40px; border-top:1px solid var(--line)
 </header>
 <main id="main" class="wrap">
   <section aria-label="Key figures" class="kpis" style="margin-top:24px">
-    <div class="kpi"><strong>{manual["executed"]}/{manual["planned"]}</strong><span>manual cases executed</span></div>
+    <div class="kpi"><strong>{manual["Pass"] + manual["Fail"]}/{manual["planned"]}</strong><span>manual cases with a Pass/Fail verdict ({manual["Blocked"]} blocked)</span></div>
     <div class="kpi"><strong>{pct(manual["pct"])}</strong><span>pass rate of executed cases</span></div>
     <div class="kpi"><strong>{len(DEFECTS)}</strong><span>defects logged ({closed} closed)</span></div>
     <div class="kpi"><strong>{LH[0]["scores"]["accessibility"]}</strong><span>Lighthouse accessibility score</span></div>

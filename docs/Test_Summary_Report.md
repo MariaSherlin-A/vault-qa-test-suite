@@ -11,7 +11,9 @@
 
 ## 1. Summary
 
-- Manual cases: **50 planned, 50 executed** — 45 passed, 3 failed, 2 blocked, 0 not run. Pass rate of executed cases: **90%**.
+> **48 of 50 manual cases have a Pass/Fail verdict.** 2 were attempted but are *Blocked*: the expected result could not be verified, so they are neither passed nor failed and need a rerun (FUN-04, FUN-14).
+
+- Manual cases: **50 planned, 50 attempted, 48 with a Pass/Fail verdict** — 45 passed, 3 failed, 2 blocked, 0 not run. Pass rate of attempted cases: **90%** (45/50).
 - API checks (automated, Postman-style): 3 planned, 3 executed, 3 passed.
 - Defects logged: **11** (10 from automated scans, 1 from manual execution), 0 closed.
 - Lighthouse accessibility score: 95 (desktop) / 95 (mobile). Mobile performance: 31.
@@ -120,6 +122,6 @@ Full steps, expected vs actual results and evidence: `Test_Suite.xlsx` → *Defe
 
 | Criterion | Met? |
 |---|---|
-| All 50 manual cases run, or each one not run is listed with a reason | Yes |
+| All 50 manual cases run, or each one not run is listed with a reason | Partly: all attempted, 2 Blocked (not verified, listed above) |
 | Every failure has a defect with severity, steps, expected vs actual and evidence | Yes |
 | No open Critical defects | Yes |
