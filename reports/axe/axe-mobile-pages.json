@@ -13,7 +13,7 @@
     "orientationAngle": 0,
     "orientationType": "portrait-primary"
   },
-  "timestamp": "2026-12-10T20:30:10.755Z",
+  "timestamp": "2026-12-10T20:40:18.964Z",
   "url": "https://mariasherlin-a.github.io/vault-qa-test-suite/",
   "toolOptions": {
     "runOnly": {
@@ -959,9 +959,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<p class=\"note\" role=\"note\"><strong>2 case(s) blocked:</strong> attempted, but the expected result could not be verified, so they count as neither passed nor failed and need a rerun.</p>",
+          "html": "<div class=\"tablewrap\" role=\"region\" aria-labelledby=\"exec\" tabindex=\"0\">",
           "target": [
-            ".note"
+            "div[aria-labelledby=\"exec\"]"
           ]
         }
       ]
@@ -1031,9 +1031,9 @@
             }
           ],
           "impact": null,
-          "html": "<p class=\"note\" role=\"note\"><strong>2 case(s) blocked:</strong> attempted, but the expected result could not be verified, so they count as neither passed nor failed and need a rerun.</p>",
+          "html": "<div class=\"tablewrap\" role=\"region\" aria-labelledby=\"exec\" tabindex=\"0\">",
           "target": [
-            ".note"
+            "div[aria-labelledby=\"exec\"]"
           ]
         }
       ]
@@ -1121,7 +1121,7 @@
           ],
           "none": [],
           "impact": null,
-          "html": "<div class=\"bar\" aria-hidden=\"true\"><span class=\"seg seg--pass\" style=\"flex:16\">16</span><span class=\"seg seg--blocked\" style=\"flex:2\">2</span></div>",
+          "html": "<div class=\"bar\" aria-hidden=\"true\"><span class=\"seg seg--pass\" style=\"flex:18\">18</span></div>",
           "target": [
             "tr:nth-child(1) > .barcell > .bar[aria-hidden=\"true\"]"
           ]
@@ -1193,9 +1193,9 @@
           "all": [],
           "none": [],
           "impact": null,
-          "html": "<p class=\"note\" role=\"note\"><strong>2 case(s) blocked:</strong> attempted, but the expected result could not be verified, so they count as neither passed nor failed and need a rerun.</p>",
+          "html": "<div class=\"tablewrap\" role=\"region\" aria-labelledby=\"exec\" tabindex=\"0\">",
           "target": [
-            ".note"
+            "div[aria-labelledby=\"exec\"]"
           ]
         }
       ]
@@ -1243,9 +1243,9 @@
             }
           ],
           "impact": null,
-          "html": "<p class=\"note\" role=\"note\"><strong>2 case(s) blocked:</strong> attempted, but the expected result could not be verified, so they count as neither passed nor failed and need a rerun.</p>",
+          "html": "<div class=\"tablewrap\" role=\"region\" aria-labelledby=\"exec\" tabindex=\"0\">",
           "target": [
-            ".note"
+            "div[aria-labelledby=\"exec\"]"
           ]
         }
       ]
@@ -1709,49 +1709,49 @@
                   },
                   {
                     "ancestry": [
-                      "html > body > main:nth-child(3) > h2:nth-child(3)"
+                      "html > body > main:nth-child(3) > h2:nth-child(2)"
                     ],
                     "level": 2
                   },
                   {
                     "ancestry": [
-                      "html > body > main:nth-child(3) > h2:nth-child(7)"
+                      "html > body > main:nth-child(3) > h2:nth-child(6)"
                     ],
                     "level": 2
                   },
                   {
                     "ancestry": [
-                      "html > body > main:nth-child(3) > h2:nth-child(9)"
+                      "html > body > main:nth-child(3) > h2:nth-child(8)"
                     ],
                     "level": 2
                   },
                   {
                     "ancestry": [
-                      "html > body > main:nth-child(3) > h2:nth-child(12)"
+                      "html > body > main:nth-child(3) > h2:nth-child(11)"
                     ],
                     "level": 2
                   },
                   {
                     "ancestry": [
-                      "html > body > main:nth-child(3) > div:nth-child(13) > div:nth-child(1) > h3:nth-child(1)"
+                      "html > body > main:nth-child(3) > div:nth-child(12) > div:nth-child(1) > h3:nth-child(1)"
                     ],
                     "level": 3
                   },
                   {
                     "ancestry": [
-                      "html > body > main:nth-child(3) > div:nth-child(13) > div:nth-child(2) > h3:nth-child(1)"
+                      "html > body > main:nth-child(3) > div:nth-child(12) > div:nth-child(2) > h3:nth-child(1)"
                     ],
                     "level": 3
                   },
                   {
                     "ancestry": [
-                      "html > body > main:nth-child(3) > div:nth-child(13) > div:nth-child(3) > h3:nth-child(1)"
+                      "html > body > main:nth-child(3) > div:nth-child(12) > div:nth-child(3) > h3:nth-child(1)"
                     ],
                     "level": 3
                   },
                   {
                     "ancestry": [
-                      "html > body > main:nth-child(3) > h2:nth-child(14)"
+                      "html > body > main:nth-child(3) > h2:nth-child(13)"
                     ],
                     "level": 2
                   }
