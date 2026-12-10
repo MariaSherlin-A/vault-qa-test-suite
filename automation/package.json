@@ -6,7 +6,8 @@
   "scripts": {
     "lighthouse": "node lighthouse.mjs",
     "axe": "node axe.mjs",
-    "api": "node api-checks.mjs"
+    "api": "node api-checks.mjs",
+    "firefox": "node firefox-smoke.mjs"
   },
   "devDependencies": {
     "axe-core": "^4.14.1",

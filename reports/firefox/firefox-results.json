@@ -1,0 +1,33 @@
+{
+  "tool": "puppeteer-core (WebDriver BiDi)",
+  "browser": "firefox/153.0.3",
+  "url": "https://steal-this-vault.vercel.app/",
+  "date": "2026-12-10",
+  "note": "Automated evidence only; does not count as manual execution.",
+  "results": [
+    {
+      "id": "CB-02",
+      "check": "home loads, key shown, live pill",
+      "pass": true,
+      "detail": "{\"title\":\"Steal This Vault\",\"live\":\"LIVE · BLOCK 11,639,306\",\"key\":true,\"scrollWidth\":1380,\"clientWidth\":1366}"
+    },
+    {
+      "id": "CB-03",
+      "check": "menu navigates to #intruders; Esc closes menu",
+      "pass": true,
+      "detail": "expandedAfterOpen=true link=08IntrudersEvery thief leaves a trail hash=#intruders reopened=true afterEsc=false"
+    },
+    {
+      "id": "CB-05",
+      "check": "single attack returns a result, no tools error",
+      "pass": true,
+      "detail": "row=Hand it a fake second signatureThe vault wants a second signature of a certain s {\"toolsError\":false,\"refused\":true,\"details\":true}"
+    },
+    {
+      "id": "CB-06 (Firefox half)",
+      "check": "Back x2 then Forward",
+      "pass": true,
+      "detail": "back1=#lab back2=(none) fwd=#lab"
+    }
+  ]
+}

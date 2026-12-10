@@ -27,7 +27,7 @@ lets visitors attack the vault live on a blockchain testnet. It is a good test t
 | [`Test_Suite.xlsx`](Test_Suite.xlsx) | QA tracker: *Summary* (live formulas), *Test Cases* (50 manual + 3 API), *Defect Log*, *Automated Evidence*. Status and severity dropdowns with Pass/Fail/Blocked colours |
 | [`docs/Accessibility_Audit.md`](docs/Accessibility_Audit.md) | Findings mapped to WCAG 2.1 success criteria, manual NVDA/keyboard results, fixes |
 | [`docs/Test_Summary_Report.md`](docs/Test_Summary_Report.md) | Planned / executed / passed / failed / blocked, pass % by module, defects by severity, chart, risks, exit criteria |
-| [`reports/`](reports) | Raw Lighthouse (HTML + JSON), axe-core (JSON per view and viewport) and API check results |
+| [`reports/`](reports) | Raw Lighthouse (HTML + JSON), axe-core (JSON per view and viewport), API check results and the automated Firefox smoke run |
 | [`evidence/screenshots/`](evidence/screenshots) | Screenshots of failures, taken during manual execution |
 | [`automation/`](automation) | Scripts that produced the automated evidence |
 | [`scripts/`](scripts) | Case definitions and the generators for the workbook, report, chart and summary page |
@@ -55,6 +55,7 @@ lets visitors attack the vault live on a blockchain testnet. It is a good test t
 | **Manual total** | **50** | |
 | API checks (status codes, headers, response times) | 3 | Automated, `automation/api-checks.mjs` |
 | Lighthouse (desktop + mobile), axe-core (4 views × 2 viewports) | — | Automated evidence; **not counted** as manual execution |
+| Firefox smoke run of the CB-02/03/05/06 flows (Puppeteer, Firefox 153) | — | Automated evidence; **not counted** as manual execution |
 
 ## Results
 
@@ -75,6 +76,7 @@ cd automation && npm install
 npm run api          # 3 API checks -> reports/api/
 npm run axe          # axe-core on 4 views x 2 viewports -> reports/axe/
 npm run lighthouse   # desktop + mobile -> reports/lighthouse/
+npm run firefox      # Firefox smoke run -> reports/firefox/ (needs Firefox installed)
 
 # rebuild the tracker, report, chart and summary page from data/
 cd ..
