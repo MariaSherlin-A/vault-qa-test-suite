@@ -111,23 +111,23 @@
   },
   {
     "id": "FUN-12",
-    "actual": "Run completed, but stopping midway wasn't verified.",
-    "status": "Pass",
+    "actual": "Not fully verified: the test expected stopping at 2/18 or 3/18; the run completed instead.",
+    "status": "Blocked",
     "environment": "Desktop, fresh browser session (browser and version not stated)",
     "executed_by": "Maria Sherlin A (manual)",
     "date": "2026-12-11",
     "defect_id": "",
-    "source": "Reported by the tester in writing, 2026-12-11"
+    "source": "Reported by the tester in writing, 2026-12-11 (verdict revised by the tester the same day)"
   },
   {
     "id": "FUN-13",
-    "actual": "Switch toggled; note text change not verified.",
-    "status": "Pass",
+    "actual": "Not fully verified: the note's behaviour in both switch states wasn't confirmed.",
+    "status": "Blocked",
     "environment": "Desktop, fresh browser session (browser and version not stated)",
     "executed_by": "Maria Sherlin A (manual)",
     "date": "2026-12-11",
     "defect_id": "",
-    "source": "Reported by the tester in writing, 2026-12-11"
+    "source": "Reported by the tester in writing, 2026-12-11 (verdict revised by the tester the same day)"
   },
   {
     "id": "FUN-14",
@@ -161,13 +161,13 @@
   },
   {
     "id": "FUN-17",
-    "actual": "Footer links and destinations inspected; new-tab behaviour not fully verified.",
-    "status": "Pass",
+    "actual": "Not fully verified: opening both external links in new tabs wasn't fully confirmed.",
+    "status": "Blocked",
     "environment": "Desktop, fresh browser session (browser and version not stated)",
     "executed_by": "Maria Sherlin A (manual)",
     "date": "2026-12-11",
     "defect_id": "",
-    "source": "Reported by the tester in writing, 2026-12-11"
+    "source": "Reported by the tester in writing, 2026-12-11 (verdict revised by the tester the same day)"
   },
   {
     "id": "FUN-18",

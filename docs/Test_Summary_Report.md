@@ -13,7 +13,7 @@
 
 > **Execution is incomplete: 18 of 50 manual cases have been run.** The other 32 are *Not Run* and are not counted as passed or failed.
 
-- Manual cases: **50 planned, 18 executed** — 16 passed, 0 failed, 2 blocked, 32 not run. Pass rate of executed cases: **89%**.
+- Manual cases: **50 planned, 18 executed** — 13 passed, 0 failed, 5 blocked, 32 not run. Pass rate of executed cases: **72%**.
 - API checks (automated, Postman-style): 3 planned, 3 executed, 3 passed.
 - Defects logged: **10** (10 from automated scans, 0 from manual execution), 0 closed.
 - Lighthouse accessibility score: 95 (desktop) / 95 (mobile). Mobile performance: 31.
@@ -24,20 +24,20 @@
 
 | Test type | Planned | Executed | Pass | Fail | Blocked | Not Run | Pass % (of executed) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Functional | 18 | 18 | 16 | 0 | 2 | 0 | 89% |
+| Functional | 18 | 18 | 13 | 0 | 5 | 0 | 72% |
 | UI | 8 | 0 | 0 | 0 | 0 | 8 | – |
 | Cross-browser | 6 | 0 | 0 | 0 | 0 | 6 | – |
 | Mobile (Android) | 8 | 0 | 0 | 0 | 0 | 8 | – |
 | Accessibility | 10 | 0 | 0 | 0 | 0 | 10 | – |
 | API | 3 | 3 | 3 | 0 | 0 | 0 | 100% |
-| **Manual total** | **50** | **18** | **16** | **0** | **2** | **32** | **89%** |
-| All incl. API | 53 | 21 | 19 | 0 | 2 | 32 | 90% |
+| **Manual total** | **50** | **18** | **13** | **0** | **5** | **32** | **72%** |
+| All incl. API | 53 | 21 | 16 | 0 | 5 | 32 | 76% |
 
 ## 3. Pass rate by module
 
 | Module | Cases | Executed | Pass | Pass % |
 |---|---:|---:|---:|---:|
-| Attack lab | 9 | 5 | 4 | 80% |
+| Attack lab | 9 | 5 | 2 | 40% |
 | Bands | 1 | 0 | 0 | – |
 | Branding | 1 | 0 | 0 | – |
 | Chain proxy | 1 | 1 | 1 | 100% |
@@ -51,7 +51,7 @@
 | Keyboard | 1 | 0 | 0 | – |
 | Labels & roles | 1 | 0 | 0 | – |
 | Layout | 1 | 0 | 0 | – |
-| Links | 1 | 1 | 1 | 100% |
+| Links | 1 | 1 | 0 | 0% |
 | Locks animation | 1 | 0 | 0 | – |
 | Navigation | 8 | 5 | 5 | 100% |
 | Network loss | 1 | 0 | 0 | – |
@@ -96,7 +96,10 @@ Full steps, expected vs actual results and evidence: `Test_Suite.xlsx` → *Defe
 | Case | Title | Status | Actual result (tester's words) | Defect |
 |---|---|---|---|---|
 | FUN-04 | 'Copy the key' copies the exact published key | Blocked | Clipboard paste could not be independently verified. |  |
+| FUN-12 | 'Stop after this one' stops a running batch cleanly | Blocked | Not fully verified: the test expected stopping at 2/18 or 3/18; the run completed instead. |  |
+| FUN-13 | 'Write my attempts into the public record' switch toggles and explains itself | Blocked | Not fully verified: the note's behaviour in both switch states wasn't confirmed. |  |
 | FUN-14 | Other buttons are disabled while an attack runs (no double submit) | Blocked | Concurrent attack behaviour wasn't verified. |  |
+| FUN-17 | External links open in a new tab and reach the right page | Blocked | Not fully verified: opening both external links in new tabs wasn't fully confirmed. |  |
 
 ## 5. Automated evidence (not counted as manual execution)
 
