@@ -58,12 +58,12 @@ footer { margin:48px 0 0; padding:24px 0 40px; border-top:1px solid var(--line);
 </header>
 <main id="main" class="wrap">
   <section aria-label="Key figures" class="kpis" style="margin-top:24px">
-    <div class="kpi"><strong>47/50</strong><span>manual cases executed</span></div>
-    <div class="kpi"><strong>96%</strong><span>pass rate of executed cases</span></div>
-    <div class="kpi"><strong>10</strong><span>defects logged (0 closed)</span></div>
+    <div class="kpi"><strong>50/50</strong><span>manual cases executed</span></div>
+    <div class="kpi"><strong>90%</strong><span>pass rate of executed cases</span></div>
+    <div class="kpi"><strong>11</strong><span>defects logged (0 closed)</span></div>
     <div class="kpi"><strong>95</strong><span>Lighthouse accessibility score</span></div>
   </section>
-  <p class="note" role="note"><strong>Execution in progress:</strong> 47 of 50 manual cases have been run. Cases not yet run are shown as “Not Run”, not as passed.</p>
+  
 
   <h2 id="exec">Execution by test type</h2>
   <div class="tablewrap" role="region" aria-labelledby="exec" tabindex="0">
@@ -74,7 +74,7 @@ footer { margin:48px 0 0; padding:24px 0 40px; border-top:1px solid var(--line);
 <tr><th scope="row">UI</th><td>8</td><td>8</td><td>8</td><td>0</td><td>0</td><td>0</td><td>100%</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--pass" style="flex:8">8</span></div></td></tr>
 <tr><th scope="row">Cross-browser</th><td>6</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>100%</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--pass" style="flex:6">6</span></div></td></tr>
 <tr><th scope="row">Mobile (Android)</th><td>8</td><td>8</td><td>8</td><td>0</td><td>0</td><td>0</td><td>100%</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--pass" style="flex:8">8</span></div></td></tr>
-<tr><th scope="row">Accessibility</th><td>10</td><td>7</td><td>7</td><td>0</td><td>0</td><td>3</td><td>100%</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--pass" style="flex:7">7</span><span class="seg seg--notrun" style="flex:3">3</span></div></td></tr>
+<tr><th scope="row">Accessibility</th><td>10</td><td>10</td><td>7</td><td>3</td><td>0</td><td>0</td><td>70%</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--pass" style="flex:7">7</span><span class="seg seg--fail" style="flex:3">3</span></div></td></tr>
 <tr><th scope="row">API</th><td>3</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>100%</td><td class="barcell"><div class="bar" aria-hidden="true"><span class="seg seg--pass" style="flex:3">3</span></div></td></tr>
     </tbody>
   </table>
@@ -89,16 +89,17 @@ footer { margin:48px 0 0; padding:24px 0 40px; border-top:1px solid var(--line);
   <table>
     <thead><tr><th scope="col">ID</th><th scope="col">Title</th><th scope="col">Severity</th><th scope="col">Priority</th><th scope="col">WCAG</th><th scope="col">Found by</th><th scope="col">Status</th></tr></thead>
     <tbody>
-<tr><th scope="row">DEF-001</th><td>Red tag and alert text fail colour contrast (4.02:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
-<tr><th scope="row">DEF-002</th><td>&#x27;[NN] // NEXT&#x27; label on the violet next-page link fails contrast (3.7:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P3</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 and Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
-<tr><th scope="row">DEF-003</th><td>Two-locks step text stays dimmed to 18% opacity after the animation (1.28:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 and Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-001</th><td>Red tag and alert text fail colour contrast (4.02:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 (automated) ; confirmed manually by Maria Sherlin A, 2026-12-11</td><td>New</td></tr>
+<tr><th scope="row">DEF-002</th><td>&#x27;[NN] // NEXT&#x27; label on the violet next-page link fails contrast (3.7:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P3</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 and Lighthouse 12.8.2 (automated) ; confirmed manually by Maria Sherlin A, 2026-12-11</td><td>New</td></tr>
+<tr><th scope="row">DEF-003</th><td>Two-locks step text stays dimmed to 18% opacity after the animation (1.28:1)</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>1.4.3 Contrast (Minimum), AA</td><td>axe-core 4.14.1 and Lighthouse 12.8.2 (automated) ; confirmed manually by Maria Sherlin A, 2026-12-11</td><td>New</td></tr>
 <tr><th scope="row">DEF-004</th><td>&#x27;Skip to the attack lab&#x27; link has no target on the home, Intruders and Technical views</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>2.4.1 Bypass Blocks, A (best-practice rule)</td><td>axe-core 4.14.1 and Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
-<tr><th scope="row">DEF-005</th><td>Lab, Intruders and Technical views have no level-1 heading; Intruders skips from h2 to h4</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>1.3.1 Info and Relationships, 2.4.6 Headings and Labels (best-practice rules)</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-005</th><td>Lab, Intruders and Technical views have no level-1 heading; Intruders skips from h2 to h4</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>1.3.1 Info and Relationships, 2.4.6 Headings and Labels (best-practice rules)</td><td>axe-core 4.14.1 (automated) ; confirmed manually by Maria Sherlin A, 2026-12-11</td><td>New</td></tr>
 <tr><th scope="row">DEF-006</th><td>Intruder tally uses an invalid &lt;dl&gt; structure</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>1.3.1 Info and Relationships, A</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
 <tr><th scope="row">DEF-007</th><td>Loading skeleton puts aria-label on a plain &lt;span&gt;</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>4.1.2 Name, Role, Value, A</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
 <tr><th scope="row">DEF-008</th><td>Scrollable code block on Technical cannot be scrolled by keyboard on small screens</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>2.1.1 Keyboard, A</td><td>axe-core 4.14.1 (automated)</td><td>New</td></tr>
 <tr><th scope="row">DEF-009</th><td>/robots.txt returns the HTML app shell instead of a robots file</td><td><span class="sev sev--low">Low</span></td><td>P3</td><td>n/a</td><td>Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
 <tr><th scope="row">DEF-010</th><td>Slow first load and layout shift on mobile (Lighthouse mobile performance 31)</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>n/a</td><td>Lighthouse 12.8.2 (automated)</td><td>New</td></tr>
+<tr><th scope="row">DEF-011</th><td>&#x27;Skip to the attack lab&#x27; link does not appear when tabbing with the keyboard</td><td><span class="sev sev--medium">Medium</span></td><td>P2</td><td>2.4.1 Bypass Blocks, A</td><td>Maria Sherlin A (manual, keyboard)</td><td>New</td></tr>
     </tbody>
   </table>
   </div>

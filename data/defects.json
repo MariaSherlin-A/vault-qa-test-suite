@@ -11,7 +11,7 @@
     "evidence": "reports/axe/axe-desktop-intruders.json, reports/axe/axe-desktop-home.json (rule color-contrast)",
     "status": "New",
     "wcag": "1.4.3 Contrast (Minimum), AA",
-    "found_by": "axe-core 4.14.1 (automated)",
+    "found_by": "axe-core 4.14.1 (automated) ; confirmed manually by Maria Sherlin A, 2026-12-11",
     "linked_case": "A11Y-08",
     "date_found": "2026-12-09"
   },
@@ -27,7 +27,7 @@
     "evidence": "reports/axe/axe-desktop-lab.json (color-contrast, .nextview > .micro); Lighthouse color-contrast audit",
     "status": "New",
     "wcag": "1.4.3 Contrast (Minimum), AA",
-    "found_by": "axe-core 4.14.1 and Lighthouse 12.8.2 (automated)",
+    "found_by": "axe-core 4.14.1 and Lighthouse 12.8.2 (automated) ; confirmed manually by Maria Sherlin A, 2026-12-11",
     "linked_case": "A11Y-08",
     "date_found": "2026-12-09"
   },
@@ -43,7 +43,7 @@
     "evidence": "reports/axe/axe-desktop-home.json, reports/axe/axe-mobile-home.json; Lighthouse color-contrast (6 of 7 items)",
     "status": "New",
     "wcag": "1.4.3 Contrast (Minimum), AA",
-    "found_by": "axe-core 4.14.1 and Lighthouse 12.8.2 (automated)",
+    "found_by": "axe-core 4.14.1 and Lighthouse 12.8.2 (automated) ; confirmed manually by Maria Sherlin A, 2026-12-11",
     "linked_case": "A11Y-08",
     "date_found": "2026-12-09"
   },
@@ -75,7 +75,7 @@
     "evidence": "reports/axe/summary.json (rules page-has-heading-one, heading-order)",
     "status": "New",
     "wcag": "1.3.1 Info and Relationships, 2.4.6 Headings and Labels (best-practice rules)",
-    "found_by": "axe-core 4.14.1 (automated)",
+    "found_by": "axe-core 4.14.1 (automated) ; confirmed manually by Maria Sherlin A, 2026-12-11",
     "linked_case": "A11Y-04",
     "date_found": "2026-12-09"
   },
@@ -158,5 +158,21 @@
     "found_by": "Lighthouse 12.8.2 (automated)",
     "linked_case": "AND-07",
     "date_found": "2026-12-09"
+  },
+  {
+    "id": "DEF-011",
+    "title": "'Skip to the attack lab' link does not appear when tabbing with the keyboard",
+    "severity": "Medium",
+    "priority": "P2",
+    "environment": "Google Chrome, Windows 11 (version not stated), keyboard only",
+    "steps": "1. Open https://steal-this-vault.vercel.app/ with no mouse\n2. Click the address bar, then press Tab once\n3. Look for the 'Skip to the attack lab' link",
+    "expected": "The first Tab shows a visible 'Skip to the attack lab' link that moves focus to the attack lab when Enter is pressed.",
+    "actual": "Skip to the attack lab didn't appear.",
+    "evidence": "Tester's written report, 2026-12-11 (no screenshot). Related: DEF-004 (skip link has no target).",
+    "status": "New",
+    "wcag": "2.4.1 Bypass Blocks, A",
+    "found_by": "Maria Sherlin A (manual, keyboard)",
+    "linked_case": "A11Y-01",
+    "date_found": "2026-12-11"
   }
 ]
