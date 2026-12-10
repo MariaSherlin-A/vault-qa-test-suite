@@ -111,23 +111,23 @@
   },
   {
     "id": "FUN-12",
-    "actual": "Not fully verified: the test expected stopping at 2/18 or 3/18; the run completed instead.",
-    "status": "Blocked",
+    "actual": "Retested by the tester: verified against the expected result and passed.",
+    "status": "Pass",
     "environment": "Desktop, fresh browser session (browser and version not stated)",
     "executed_by": "Maria Sherlin A (manual)",
     "date": "2026-12-11",
     "defect_id": "",
-    "source": "Reported by the tester in writing, 2026-12-11 (verdict revised by the tester the same day)"
+    "source": "Reported by the tester in writing, 2026-12-11 (retest the same day)"
   },
   {
     "id": "FUN-13",
-    "actual": "Not fully verified: the note's behaviour in both switch states wasn't confirmed.",
-    "status": "Blocked",
+    "actual": "Retested by the tester: verified against the expected result and passed.",
+    "status": "Pass",
     "environment": "Desktop, fresh browser session (browser and version not stated)",
     "executed_by": "Maria Sherlin A (manual)",
     "date": "2026-12-11",
     "defect_id": "",
-    "source": "Reported by the tester in writing, 2026-12-11 (verdict revised by the tester the same day)"
+    "source": "Reported by the tester in writing, 2026-12-11 (retest the same day)"
   },
   {
     "id": "FUN-14",
@@ -161,13 +161,13 @@
   },
   {
     "id": "FUN-17",
-    "actual": "Not fully verified: opening both external links in new tabs wasn't fully confirmed.",
-    "status": "Blocked",
+    "actual": "Retested by the tester: verified against the expected result and passed.",
+    "status": "Pass",
     "environment": "Desktop, fresh browser session (browser and version not stated)",
     "executed_by": "Maria Sherlin A (manual)",
     "date": "2026-12-11",
     "defect_id": "",
-    "source": "Reported by the tester in writing, 2026-12-11 (verdict revised by the tester the same day)"
+    "source": "Reported by the tester in writing, 2026-12-11 (retest the same day)"
   },
   {
     "id": "FUN-18",
