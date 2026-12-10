@@ -11,9 +11,7 @@
 
 ## 1. Summary
 
-> **48 of 50 manual cases have a Pass/Fail verdict.** 2 were attempted but are *Blocked*: the expected result could not be verified, so they are neither passed nor failed and need a rerun (FUN-04, FUN-14).
-
-- Manual cases: **50 planned, 50 attempted, 48 with a Pass/Fail verdict** — 45 passed, 3 failed, 2 blocked, 0 not run. Pass rate of attempted cases: **90%** (45/50).
+- Manual cases: **50 planned, 50 attempted, 50 with a Pass/Fail verdict** — 47 passed, 3 failed, 0 blocked, 0 not run. Pass rate of attempted cases: **94%** (47/50).
 - API checks (automated, Postman-style): 3 planned, 3 executed, 3 passed.
 - Defects logged: **11** (10 from automated scans, 1 from manual execution), 0 closed.
 - Lighthouse accessibility score: 95 (desktop) / 95 (mobile). Mobile performance: 31.
@@ -24,20 +22,20 @@
 
 | Test type | Planned | Executed | Pass | Fail | Blocked | Not Run | Pass % (of executed) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Functional | 18 | 18 | 16 | 0 | 2 | 0 | 89% |
+| Functional | 18 | 18 | 18 | 0 | 0 | 0 | 100% |
 | UI | 8 | 8 | 8 | 0 | 0 | 0 | 100% |
 | Cross-browser | 6 | 6 | 6 | 0 | 0 | 0 | 100% |
 | Mobile (Android) | 8 | 8 | 8 | 0 | 0 | 0 | 100% |
 | Accessibility | 10 | 10 | 7 | 3 | 0 | 0 | 70% |
 | API | 3 | 3 | 3 | 0 | 0 | 0 | 100% |
-| **Manual total** | **50** | **50** | **45** | **3** | **2** | **0** | **90%** |
-| All incl. API | 53 | 53 | 48 | 3 | 2 | 0 | 91% |
+| **Manual total** | **50** | **50** | **47** | **3** | **0** | **0** | **94%** |
+| All incl. API | 53 | 53 | 50 | 3 | 0 | 0 | 94% |
 
 ## 3. Pass rate by module
 
 | Module | Cases | Executed | Pass | Pass % |
 |---|---:|---:|---:|---:|
-| Attack lab | 9 | 9 | 8 | 89% |
+| Attack lab | 9 | 9 | 9 | 100% |
 | Bands | 1 | 1 | 1 | 100% |
 | Branding | 1 | 1 | 1 | 100% |
 | Chain proxy | 1 | 1 | 1 | 100% |
@@ -45,7 +43,7 @@
 | Controls | 1 | 1 | 1 | 100% |
 | Focus | 2 | 2 | 2 | 100% |
 | Header | 1 | 1 | 1 | 100% |
-| Home | 9 | 9 | 8 | 89% |
+| Home | 9 | 9 | 9 | 100% |
 | Hosting | 1 | 1 | 1 | 100% |
 | Intruders | 1 | 1 | 1 | 100% |
 | Keyboard | 1 | 1 | 0 | 0% |
@@ -96,8 +94,6 @@ Full steps, expected vs actual results and evidence: `Test_Suite.xlsx` → *Defe
 
 | Case | Title | Status | Actual result (tester's words) | Defect |
 |---|---|---|---|---|
-| FUN-04 | 'Copy the key' copies the exact published key | Blocked | Clipboard paste could not be independently verified. |  |
-| FUN-14 | Other buttons are disabled while an attack runs (no double submit) | Blocked | Concurrent attack behaviour wasn't verified. |  |
 | A11Y-01 | Whole site is usable with the keyboard only (incl. skip link) | Fail | Skip to the attack lab didn't appear. | DEF-011 |
 | A11Y-04 | NVDA: page title, headings and landmarks make sense | Fail | Defect found: headings check failed (see DEF-005). | DEF-005 |
 | A11Y-08 | Text colour contrast meets 4.5:1 (3:1 for large text) | Fail | Fail: the three text samples are below 4.5:1. The tester confirmed the failure; the ratios on record (4.02:1, 3.7:1, 1.28:1) are from the axe-core scan, as the tester did not supply DevTools readings. | DEF-001, DEF-002, DEF-003 |
@@ -122,6 +118,6 @@ Full steps, expected vs actual results and evidence: `Test_Suite.xlsx` → *Defe
 
 | Criterion | Met? |
 |---|---|
-| All 50 manual cases run, or each one not run is listed with a reason | Partly: all attempted, 2 Blocked (not verified, listed above) |
+| All 50 manual cases run, or each one not run is listed with a reason | Yes |
 | Every failure has a defect with severity, steps, expected vs actual and evidence | Yes |
 | No open Critical defects | Yes |

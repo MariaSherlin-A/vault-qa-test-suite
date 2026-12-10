@@ -31,13 +31,13 @@
   },
   {
     "id": "FUN-04",
-    "actual": "Clipboard paste could not be independently verified.",
-    "status": "Blocked",
+    "actual": "Retested by the tester: Pass (no further observation given).",
+    "status": "Pass",
     "environment": "Desktop, fresh browser session (browser and version not stated)",
     "executed_by": "Maria Sherlin A (manual)",
     "date": "2026-12-11",
     "defect_id": "",
-    "source": "Reported by the tester in writing, 2026-12-11"
+    "source": "Reported by the tester in writing, 2026-12-11 (retest the same day)"
   },
   {
     "id": "FUN-05",
@@ -131,13 +131,13 @@
   },
   {
     "id": "FUN-14",
-    "actual": "Concurrent attack behaviour wasn't verified.",
-    "status": "Blocked",
+    "actual": "Retested by the tester: Pass (no further observation given).",
+    "status": "Pass",
     "environment": "Desktop, fresh browser session (browser and version not stated)",
     "executed_by": "Maria Sherlin A (manual)",
     "date": "2026-12-11",
     "defect_id": "",
-    "source": "Reported by the tester in writing, 2026-12-11"
+    "source": "Reported by the tester in writing, 2026-12-11 (retest the same day)"
   },
   {
     "id": "FUN-15",
