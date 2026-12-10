@@ -65,6 +65,16 @@ Full numbers are in the [test summary report](docs/Test_Summary_Report.md), gene
 
 ![Execution status by test type](docs/img/execution_status.png)
 
+## Screenshots
+
+Captured on 2026-12-11 with `automation/capture-readme.mjs` (headless Chrome, 1366×768) to show what was tested. These are illustrations, not test evidence.
+
+| Application under test (home) | Attack lab |
+|---|---|
+| ![Steal This Vault home page showing the published key and the 9,989 QOR balance](docs/img/app-home.png) | ![Attack lab page listing the attacks with Try it buttons](docs/img/app-lab.png) |
+
+![Summary page: 50 of 50 manual cases with a verdict, 94% pass rate, 11 defects](docs/img/summary-page.png)
+
 ## Tools
 
 Excel (openpyxl-generated tracker) · Chrome DevTools · NVDA · Lighthouse 12 · axe-core 4.14 ·
