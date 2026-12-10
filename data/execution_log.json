@@ -400,6 +400,76 @@
     "source": "Reported by the tester in writing, 2026-12-11"
   },
   {
+    "id": "A11Y-02",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Google Chrome, Windows 11, keyboard only (versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "A11Y-03",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Google Chrome, Windows 11, keyboard only (versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "A11Y-05",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Google Chrome, Windows 11, NVDA (versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "A11Y-06",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Google Chrome, Windows 11, NVDA (versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "A11Y-07",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Google Chrome, Windows 11, NVDA (versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "A11Y-09",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Google Chrome, Windows 11 (versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "A11Y-10",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Google Chrome, Windows 11 (versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
     "id": "API-01",
     "actual": "HTTP 200; median 70 ms over 5 runs (847, 89, 41, 70, 40 ms); all assertions passed",
     "status": "Pass",

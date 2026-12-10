@@ -65,15 +65,15 @@ Results are recorded in the tester's own words, exactly as reported, and are gen
 | Case | Check | Status | Actual result (tester's words) | Environment | Date |
 |---|---|---|---|---|---|
 | A11Y-01 | Whole site is usable with the keyboard only (incl. skip link) | Not Run | — | — | — |
-| A11Y-02 | Focus indicator is clearly visible on every control | Not Run | — | — | — |
-| A11Y-03 | Focus moves into the menu and returns to the Menu button when it closes | Not Run | — | — | — |
+| A11Y-02 | Focus indicator is clearly visible on every control | Pass | Reported by the tester as Pass: matches the expected result (no further observation given). | Google Chrome, Windows 11, keyboard only (versions not stated) | 2026-12-11 |
+| A11Y-03 | Focus moves into the menu and returns to the Menu button when it closes | Pass | Reported by the tester as Pass: matches the expected result (no further observation given). | Google Chrome, Windows 11, keyboard only (versions not stated) | 2026-12-11 |
 | A11Y-04 | NVDA: page title, headings and landmarks make sense | Not Run | — | — | — |
-| A11Y-05 | NVDA: attack buttons have clear names and results are announced | Not Run | — | — | — |
-| A11Y-06 | Images and graphics have text alternatives; decorative icons are hidden | Not Run | — | — | — |
-| A11Y-07 | Form controls announce name, role and state | Not Run | — | — | — |
+| A11Y-05 | NVDA: attack buttons have clear names and results are announced | Pass | Reported by the tester as Pass: matches the expected result (no further observation given). | Google Chrome, Windows 11, NVDA (versions not stated) | 2026-12-11 |
+| A11Y-06 | Images and graphics have text alternatives; decorative icons are hidden | Pass | Reported by the tester as Pass: matches the expected result (no further observation given). | Google Chrome, Windows 11, NVDA (versions not stated) | 2026-12-11 |
+| A11Y-07 | Form controls announce name, role and state | Pass | Reported by the tester as Pass: matches the expected result (no further observation given). | Google Chrome, Windows 11, NVDA (versions not stated) | 2026-12-11 |
 | A11Y-08 | Text colour contrast meets 4.5:1 (3:1 for large text) | Not Run | — | — | — |
-| A11Y-09 | 200% browser zoom: content reflows, nothing lost | Not Run | — | — | — |
-| A11Y-10 | 'Reduce motion' setting turns off the big animations | Not Run | — | — | — |
+| A11Y-09 | 200% browser zoom: content reflows, nothing lost | Pass | Reported by the tester as Pass: matches the expected result (no further observation given). | Google Chrome, Windows 11 (versions not stated) | 2026-12-11 |
+| A11Y-10 | 'Reduce motion' setting turns off the big animations | Pass | Reported by the tester as Pass: matches the expected result (no further observation given). | Google Chrome, Windows 11 (versions not stated) | 2026-12-11 |
 <!-- MANUAL-A11Y:END -->
 
 ## 5. Conformance statement
