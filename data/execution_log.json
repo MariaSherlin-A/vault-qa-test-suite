@@ -1,5 +1,185 @@
 [
   {
+    "id": "FUN-01",
+    "actual": "Hero, key and Copy button visible. No loader observed.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-02",
+    "actual": "Live block number increased continuously.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-03",
+    "actual": "Balance consistent at 9.989 QOR.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-04",
+    "actual": "Clipboard paste could not be independently verified.",
+    "status": "Blocked",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-05",
+    "actual": "All nine menu sections and side-panel details visible.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-06",
+    "actual": "Close and Esc both worked.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-07",
+    "actual": "Attack Lab navigation and URL correct.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-08",
+    "actual": "Direct #drill navigation worked.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-09",
+    "actual": "NEXT navigation worked; Technical had no NEXT.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-10",
+    "actual": "Attack refused, explanation and Details displayed.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-11",
+    "actual": "18/18 refused, 0 QOR lost, 0 got in.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-12",
+    "actual": "Run completed, but stopping midway wasn't verified.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-13",
+    "actual": "Switch toggled; note text change not verified.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-14",
+    "actual": "Concurrent attack behaviour wasn't verified.",
+    "status": "Blocked",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-15",
+    "actual": "Q-Day and Today comparison displayed.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-16",
+    "actual": "Intruders summary, legend and explorer links visible.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-17",
+    "actual": "Footer links and destinations inspected; new-tab behaviour not fully verified.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "FUN-18",
+    "actual": "QoreX not-installed message and download links displayed.",
+    "status": "Pass",
+    "environment": "Desktop, fresh browser session (browser and version not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
     "id": "API-01",
     "actual": "HTTP 200; median 70 ms over 5 runs (847, 89, 41, 70, 40 ms); all assertions passed",
     "status": "Pass",
