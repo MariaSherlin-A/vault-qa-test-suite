@@ -320,6 +320,86 @@
     "source": "Reported by the tester in writing, 2026-12-11"
   },
   {
+    "id": "AND-01",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Tester's own Android phone, Chrome (model and versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "AND-02",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Tester's own Android phone, Chrome (model and versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "AND-03",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Tester's own Android phone, Chrome (model and versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "AND-04",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Tester's own Android phone, Chrome (model and versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "AND-05",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Tester's own Android phone, Chrome (model and versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "AND-06",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Tester's own Android phone, Chrome (model and versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "AND-07",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Tester's own Android phone, Chrome (model and versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
+    "id": "AND-08",
+    "actual": "Reported by the tester as Pass: matches the expected result (no further observation given).",
+    "status": "Pass",
+    "environment": "Tester's own Android phone, Chrome (model and versions not stated)",
+    "executed_by": "Maria Sherlin A (manual)",
+    "date": "2026-12-11",
+    "defect_id": "",
+    "source": "Reported by the tester in writing, 2026-12-11"
+  },
+  {
     "id": "API-01",
     "actual": "HTTP 200; median 70 ms over 5 runs (847, 89, 41, 70, 40 ms); all assertions passed",
     "status": "Pass",
