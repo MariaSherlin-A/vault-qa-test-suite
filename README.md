@@ -28,7 +28,7 @@ lets visitors attack the vault live on a blockchain testnet. It is a good test t
 | [`docs/Accessibility_Audit.md`](docs/Accessibility_Audit.md) | Findings mapped to WCAG 2.1 success criteria, manual NVDA/keyboard results, fixes |
 | [`docs/Test_Summary_Report.md`](docs/Test_Summary_Report.md) | Planned / executed / passed / failed / blocked, pass % by module, defects by severity, chart, risks, exit criteria |
 | [`reports/`](reports) | Raw Lighthouse (HTML + JSON), axe-core (JSON per view and viewport), API check results and the automated Firefox smoke run |
-| [`evidence/screenshots/`](evidence/screenshots) | Screenshots of failures, taken during manual execution |
+| [`evidence/screenshots/`](evidence/screenshots) | Folder for failure screenshots (none were submitted for the 2026-12-11 run; the failures are described in the tester's words) |
 | [`automation/`](automation) | Scripts that produced the automated evidence |
 | [`scripts/`](scripts) | Case definitions and the generators for the workbook, report, chart and summary page |
 | [`data/`](data) | The execution log (results as reported by the tester) and the defect log |
@@ -39,7 +39,7 @@ lets visitors attack the vault live on a blockchain testnet. It is a good test t
 2. **Test planning.** Scope, environments, entry/exit criteria, severity and priority scales, risks ([plan](docs/Test_Plan.md)).
 3. **Test design.** 50 cases with preconditions, numbered steps, test data and expected results, using equivalence partitioning, state transitions, boundary values (200% zoom, largest font, 3G) and error guessing (network loss, double submit, missing wallet).
 4. **Environment setup.** Chrome, Edge and Firefox on Windows 11; Chrome on a real Android phone; NVDA.
-5. **Execution.** Every manual case run by hand. The actual result is recorded in the tester's words with environment, name and date. Failures get a screenshot.
+5. **Execution.** Every manual case run by hand. The actual result is recorded in the tester's words with environment, name and date. Failures should get a screenshot; for the 2026-12-11 run the failures were reported in writing without screenshots.
 6. **Defect reporting.** Each defect has severity, priority, environment, steps, expected vs actual, evidence and WCAG reference. Life cycle: New → Open → Fixed → Retest → Closed.
 7. **Closure.** [Test summary report](docs/Test_Summary_Report.md) and the [summary page](https://mariasherlin-a.github.io/vault-qa-test-suite/).
 
@@ -59,7 +59,9 @@ lets visitors attack the vault live on a blockchain testnet. It is a good test t
 
 ## Results
 
-The current numbers are in the [test summary report](docs/Test_Summary_Report.md), generated from the execution log.
+**50 of 50 manual cases executed by hand (2026-12-11): 45 Pass, 3 Fail, 2 Blocked.** 3 of 3 API checks passed (automated).
+11 defects logged: 10 found by the automated scans (5 of them confirmed in manual runs) and 1 found by hand (DEF-011, skip link not appearing for keyboard users).
+Full numbers are in the [test summary report](docs/Test_Summary_Report.md), generated from the execution log.
 
 ![Execution status by test type](docs/img/execution_status.png)
 
