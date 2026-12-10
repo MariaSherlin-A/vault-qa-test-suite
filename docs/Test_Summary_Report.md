@@ -11,9 +11,9 @@
 
 ## 1. Summary
 
-> **Execution is incomplete: 18 of 50 manual cases have been run.** The other 32 are *Not Run* and are not counted as passed or failed.
+> **Execution is incomplete: 32 of 50 manual cases have been run.** The other 18 are *Not Run* and are not counted as passed or failed.
 
-- Manual cases: **50 planned, 18 executed** — 16 passed, 0 failed, 2 blocked, 32 not run. Pass rate of executed cases: **89%**.
+- Manual cases: **50 planned, 32 executed** — 30 passed, 0 failed, 2 blocked, 18 not run. Pass rate of executed cases: **94%**.
 - API checks (automated, Postman-style): 3 planned, 3 executed, 3 passed.
 - Defects logged: **10** (10 from automated scans, 0 from manual execution), 0 closed.
 - Lighthouse accessibility score: 95 (desktop) / 95 (mobile). Mobile performance: 31.
@@ -25,35 +25,35 @@
 | Test type | Planned | Executed | Pass | Fail | Blocked | Not Run | Pass % (of executed) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Functional | 18 | 18 | 16 | 0 | 2 | 0 | 89% |
-| UI | 8 | 0 | 0 | 0 | 0 | 8 | – |
-| Cross-browser | 6 | 0 | 0 | 0 | 0 | 6 | – |
+| UI | 8 | 8 | 8 | 0 | 0 | 0 | 100% |
+| Cross-browser | 6 | 6 | 6 | 0 | 0 | 0 | 100% |
 | Mobile (Android) | 8 | 0 | 0 | 0 | 0 | 8 | – |
 | Accessibility | 10 | 0 | 0 | 0 | 0 | 10 | – |
 | API | 3 | 3 | 3 | 0 | 0 | 0 | 100% |
-| **Manual total** | **50** | **18** | **16** | **0** | **2** | **32** | **89%** |
-| All incl. API | 53 | 21 | 19 | 0 | 2 | 32 | 90% |
+| **Manual total** | **50** | **32** | **30** | **0** | **2** | **18** | **94%** |
+| All incl. API | 53 | 35 | 33 | 0 | 2 | 18 | 94% |
 
 ## 3. Pass rate by module
 
 | Module | Cases | Executed | Pass | Pass % |
 |---|---:|---:|---:|---:|
-| Attack lab | 9 | 5 | 4 | 80% |
-| Bands | 1 | 0 | 0 | – |
-| Branding | 1 | 0 | 0 | – |
+| Attack lab | 9 | 8 | 7 | 88% |
+| Bands | 1 | 1 | 1 | 100% |
+| Branding | 1 | 1 | 1 | 100% |
 | Chain proxy | 1 | 1 | 1 | 100% |
 | Colour contrast | 1 | 0 | 0 | – |
-| Controls | 1 | 0 | 0 | – |
+| Controls | 1 | 1 | 1 | 100% |
 | Focus | 2 | 0 | 0 | – |
-| Header | 1 | 0 | 0 | – |
-| Home | 9 | 5 | 4 | 80% |
+| Header | 1 | 1 | 1 | 100% |
+| Home | 9 | 7 | 6 | 86% |
 | Hosting | 1 | 1 | 1 | 100% |
 | Intruders | 1 | 1 | 1 | 100% |
 | Keyboard | 1 | 0 | 0 | – |
 | Labels & roles | 1 | 0 | 0 | – |
-| Layout | 1 | 0 | 0 | – |
+| Layout | 1 | 1 | 1 | 100% |
 | Links | 1 | 1 | 1 | 100% |
-| Locks animation | 1 | 0 | 0 | – |
-| Navigation | 8 | 5 | 5 | 100% |
+| Locks animation | 1 | 1 | 1 | 100% |
+| Navigation | 8 | 7 | 7 | 100% |
 | Network loss | 1 | 0 | 0 | – |
 | Network throttling | 1 | 0 | 0 | – |
 | Non-text content | 1 | 0 | 0 | – |
@@ -62,7 +62,7 @@
 | Routing | 1 | 1 | 1 | 100% |
 | Screen reader (NVDA) | 2 | 0 | 0 | – |
 | Small screen | 1 | 0 | 0 | – |
-| Typography | 1 | 0 | 0 | – |
+| Typography | 1 | 1 | 1 | 100% |
 | Wallet | 1 | 1 | 1 | 100% |
 | Zoom & reflow | 1 | 0 | 0 | – |
 
@@ -109,7 +109,7 @@ Full steps, expected vs actual results and evidence: `Test_Suite.xlsx` → *Defe
 
 ## 6. Risks and open items
 
-- 32 manual cases have not been run yet; their features are untested by hand.
+- 18 manual cases have not been run yet; their features are untested by hand.
 - Open Medium-or-higher defects: DEF-001, DEF-002, DEF-003, DEF-008, DEF-010. Users with low vision or keyboard-only use are the most affected.
 - Live testnet data changes between runs (block height, balance, intruder count); results check behaviour, not fixed values.
 - One Android device and no Safari/iOS coverage (declared out of scope in the plan).
@@ -119,6 +119,6 @@ Full steps, expected vs actual results and evidence: `Test_Suite.xlsx` → *Defe
 
 | Criterion | Met? |
 |---|---|
-| All 50 manual cases run, or each one not run is listed with a reason | No: 32 not run |
+| All 50 manual cases run, or each one not run is listed with a reason | No: 18 not run |
 | Every failure has a defect with severity, steps, expected vs actual and evidence | Yes |
 | No open Critical defects | Yes |
