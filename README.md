@@ -60,7 +60,7 @@ lets visitors attack the vault live on a blockchain testnet. It is a good test t
 ## Results
 
 **50 of 50 manual cases executed by hand (2026-12-11): 45 Pass, 3 Fail, 2 Blocked.** 3 of 3 API checks passed (automated).
-11 defects logged: 10 found by the automated scans (5 of them confirmed in manual runs) and 1 found by hand (DEF-011, skip link not appearing for keyboard users).
+11 defects logged: 10 found by the automated scans (4 of them confirmed in manual runs: DEF-001, 002, 003, 005) and 1 found by hand (DEF-011, skip link not appearing for keyboard users).
 Full numbers are in the [test summary report](docs/Test_Summary_Report.md), generated from the execution log.
 
 ![Execution status by test type](docs/img/execution_status.png)
