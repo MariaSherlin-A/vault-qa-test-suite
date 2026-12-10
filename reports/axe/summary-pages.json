@@ -1,0 +1,29 @@
+{
+  "scannedAt": "2026-12-10T20:27:07.983Z",
+  "axeVersion": "4.14.1",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "best-practice"
+  ],
+  "runs": [
+    {
+      "form": "desktop",
+      "page": "pages",
+      "url": "https://mariasherlin-a.github.io/vault-qa-test-suite/",
+      "file": "axe-desktop-pages.json",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "form": "mobile",
+      "page": "pages",
+      "url": "https://mariasherlin-a.github.io/vault-qa-test-suite/",
+      "file": "axe-mobile-pages.json",
+      "violations": [],
+      "incomplete": []
+    }
+  ]
+}
